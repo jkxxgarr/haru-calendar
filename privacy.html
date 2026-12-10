@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>개인정보처리방침 - 하루캘린더 (HaruCalendar)</title>
+<link rel="icon" href="icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <header><img src="icon.png" alt=""><h1>개인정보처리방침</h1></header>
+  <p class="sub">하루캘린더 (HaruCalendar) · 시행일 2026년 12월 10일</p>
+
+  <h2>1. 개요</h2>
+  <p>하루캘린더(이하 "앱")는 사용자의 Windows PC에서 실행되는 데스크톱 캘린더 위젯입니다. 앱 개발자는 별도의 서버를 운영하지 않으며, 앱은 사용자의 PC와 Google 서버 사이에서만 통신합니다.</p>
+
+  <h2>2. 접근하는 Google 사용자 데이터</h2>
+  <p>사용자가 Google 계정 연결을 허용하면 앱은 다음 권한(범위)으로만 데이터에 접근합니다.</p>
+  <ul>
+    <li><code>calendar.readonly</code> — 캘린더 목록과 일정(제목, 시간, 장소, 메모, 화상 회의 링크 등)을 읽어 위젯에 표시</li>
+    <li><code>calendar.events</code> — 사용자가 위젯에서 요청한 경우에만 일정을 추가·수정·삭제</li>
+  </ul>
+  <p>Gmail, Google Drive, 연락처 등 다른 Google 데이터에는 접근하지 않습니다.</p>
+
+  <h2>3. 이용 목적</h2>
+  <ul>
+    <li>사용자의 일정을 바탕화면 위젯에 표시</li>
+    <li>사용자가 요청한 일정 추가·수정·삭제</li>
+    <li>사용자가 켠 경우 일정 시작 전 Windows 알림 표시</li>
+  </ul>
+  <p>위 목적 외에는 사용하지 않으며, 광고·분석·프로파일링·머신러닝 학습 등에 사용하지 않습니다.</p>
+
+  <h2>4. 저장과 보호</h2>
+  <ul>
+    <li>로그인 토큰, OAuth 클라이언트 정보, iCal 비공개 주소는 사용자 PC의 앱 데이터 폴더(<code>%APPDATA%\HaruCalendar</code>)에 Windows 데이터 보호(DPAPI)로 암호화해 저장합니다.</li>
+    <li>오프라인에서도 일정을 보여 주기 위해 최근 일정 일부를 같은 폴더에 캐시합니다.</li>
+    <li>이 데이터는 사용자 PC를 벗어나지 않으며, 개발자는 이에 접근할 수 없습니다.</li>
+  </ul>
+
+  <h2>5. 제3자 제공</h2>
+  <p>앱은 Google 사용자 데이터를 제3자에게 판매·제공·공유하지 않습니다. 앱이 통신하는 곳은 Google 서버(일정 조회·변경, 로그인, 대한민국 공휴일 공개 캘린더)뿐입니다.</p>
+
+  <h2>6. Google API 서비스 사용자 데이터 정책 준수</h2>
+  <div class="box">하루캘린더가 Google API에서 받은 정보를 사용하고 다른 앱으로 전송하는 방식은 제한된 사용(Limited Use) 요구사항을 포함한 <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API 서비스 사용자 데이터 정책</a>을 준수합니다.</div>
+
+  <h2>7. 데이터 삭제와 권한 철회</h2>
+  <ul>
+    <li>앱 설정에서 <b>로그아웃</b>하면 로그인 토큰을 폐기하고 PC에서 삭제합니다.</li>
+    <li><a href="https://myaccount.google.com/permissions">Google 계정의 서드파티 액세스</a> 페이지에서 언제든 앱의 접근 권한을 철회할 수 있습니다.</li>
+    <li>앱을 제거하고 <code>%APPDATA%\HaruCalendar</code> 폴더를 지우면 PC에 남은 모든 앱 데이터가 삭제됩니다.</li>
+  </ul>
+
+  <h2>8. 변경과 문의</h2>
+  <p>이 방침이 바뀌면 이 페이지에 게시합니다. 문의는 <a href="https://github.com/jkxxgarr/haru-calendar/issues">GitHub Issues</a>로 해 주세요.</p>
+
+  <h2 id="en">English summary</h2>
+  <p>HaruCalendar is a desktop widget that runs on the user's Windows PC. The developer operates no servers; the app communicates only with Google.</p>
+  <ul>
+    <li><b>Data accessed:</b> with the user's consent, <code>calendar.readonly</code> (calendar list and events, to display them) and <code>calendar.events</code> (to create, edit or delete events only when the user asks). No other Google data is accessed.</li>
+    <li><b>Use:</b> only to display the user's events, perform the edits the user requests, and show optional reminders. Not used for advertising, analytics, profiling or model training.</li>
+    <li><b>Storage:</b> tokens and settings are stored only on the user's PC, encrypted with Windows DPAPI; a local cache of recent events enables offline display.</li>
+    <li><b>Sharing:</b> Google user data is never sold, transferred or shared with third parties.</li>
+    <li><b>Limited Use:</b> HaruCalendar's use and transfer of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</li>
+    <li><b>Deletion:</b> sign out in the app, revoke access at <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>, or uninstall the app and delete <code>%APPDATA%\HaruCalendar</code>.</li>
+  </ul>
+
+  <footer><a href="index.html">하루캘린더 홈</a></footer>
+</main>
+</body>
+</html>
